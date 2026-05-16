@@ -1,132 +1,61 @@
-# 🎤 Voice Gender Classification System
+# 🎙️ Voice Gender Classification System
+
+A Machine Learning based application that classifies voice samples as **Male** or **Female** using audio processing and real-time prediction techniques.
+
+---
 
 ## 📌 Project Overview
 
-This project is a **Voice Gender Classification System** that predicts whether a voice belongs to a **male or female speaker** using machine learning techniques.
-
-The system processes audio files, extracts **MFCC (Mel Frequency Cepstral Coefficients) features**, and uses a trained machine learning model to classify the gender.
-
-A **Flask web application** is used to deploy the model so users can easily upload an audio file and get predictions.
+This project uses Machine Learning and audio feature extraction techniques to analyze voice samples and predict gender accurately.  
+The system extracts important voice features using **Librosa** and performs classification using **Scikit-learn** models.
 
 ---
 
 ## 🚀 Features
 
-* Upload voice audio file
-* Automatic gender prediction
-* MFCC feature extraction
-* Machine learning classification
-* Flask API based deployment
-* Simple web interface
+- Built a voice gender classification model using **Python** and **Scikit-learn**
+- Extracted **MFCC (Mel Frequency Cepstral Coefficients)** audio features using **Librosa**
+- Applied audio preprocessing and feature analysis for better prediction accuracy
+- Developed a **Flask API backend** for model serving and prediction
+- Created a simple web interface for:
+  - Audio file upload
+  - Real-time gender prediction
+  - Prediction result display
 
 ---
 
-## 🧠 Technologies Used
+## 🛠️ Technologies Used
 
-* Python
-* Machine Learning
-* Flask
-* Librosa
-* NumPy
-* Scikit-learn
-* HTML / CSS
-
----
-
-## 📂 Project Structure
-
-```
-Voice-Gender-Classification/
-│
-├── app.py
-├── model.pkl
-├── requirements.txt
-│
-├── templates/
-│   └── index.html
-│
-├── notebook/
-│   └── Flask_Gender_API_Deployment.ipynb
-│
-├── presentation/
-│   └── Voice_Gender_Classification_PPT.pptx
-│
-└── dataset/
-    ├── Male
-    └── Female
-```
+- Python  
+- Scikit-learn  
+- Librosa  
+- Flask  
+- NumPy  
+- Pandas  
+- HTML/CSS  
 
 ---
 
-## ⚙️ Installation
+## 📊 Project Workflow
 
-### 1️⃣ Clone the Repository
-
-```
-git clone https://github.com/yourusername/voice-gender-classification.git
-```
-
-### 2️⃣ Go to the Project Directory
-
-```
-cd voice-gender-classification
-```
-
-### 3️⃣ Install Required Libraries
-
-```
-pip install -r requirements.txt
-```
-
-### 4️⃣ Run the Flask Application
-
-```
-python app.py
-```
-
-### 5️⃣ Open in Browser
-
-```
-http://127.0.0.1:5000
-```
+1. Audio Collection  
+2. Audio Preprocessing  
+3. MFCC Feature Extraction  
+4. Model Training  
+5. Gender Prediction  
+6. Real-Time Result Display  
 
 ---
 
-## 🔍 How the System Works
+## ✅ Output
 
-1. User uploads a voice audio file
-2. Audio features are extracted using **MFCC**
-3. Extracted features are given to the trained ML model
-4. The model predicts **Male or Female voice**
-
----
-
-## 📊 Dataset
-
-The dataset contains **voice samples of male and female speakers** organized into two folders:
-
-* Male
-* Female
-
-These samples are used to train the gender classification model.
-
----
-
-## 🔮 Future Improvements
-
-* Deep learning models (CNN / LSTM)
-* Higher accuracy with larger datasets
-* Real-time voice prediction
-* Cloud deployment
+- Real-time Voice Analysis  
+- Accurate Gender Prediction  
+- Interactive Web Interface  
+- Fast Audio Processing  
 
 ---
 
 ## 👨‍💻 Author
 
-**Tikendra Pathe**
-
----
-
-## ⭐ Support
-
-If you like this project, please **star ⭐ the repository** on GitHub.
+**Suryakant Sahu**
